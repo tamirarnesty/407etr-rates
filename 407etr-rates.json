@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "description": "407 ETR light vehicle toll rates — flat lookup format for iOS Shortcuts",
+    "vehicle_class": "light",
+    "effective_date": "2026-01-01",
+    "source": "https://www.407etr.com/en/rate-chart-light",
+    "last_updated": "2026-01-01",
+    "notes": "Rates in cents per km. trip_toll_charge in dollars. Key format: {direction}-{daytype}-{bracket_start_mins}. Weekday thresholds (mins past midnight): 0,300,420,570,630,870,930,1080,1260. Weekend thresholds: 0,510,600,1140,1260.",
+
+    "bracket_thresholds": {
+      "weekday": [0, 300, 420, 570, 630, 870, 930, 1080, 1260],
+      "weekend": [0, 510, 600, 1140, 1260]
+    },
+
+    "routes": {
+      "brock_to_bathurst":  { "z8": 2.172, "z9": 5.003, "z10": 7.252, "z11": 8.839, "z12": 7.854 },
+      "bathurst_to_brock":  { "z8": 2.172, "z9": 5.003, "z10": 7.252, "z11": 8.839, "z12": 7.854 },
+      "404_to_bathurst":    { "z8": 2.172, "z9": 5.003, "z10": 0,     "z11": 0,     "z12": 0     },
+      "bathurst_to_404":    { "z8": 2.172, "z9": 5.003, "z10": 0,     "z11": 0,     "z12": 0     }
+    }
+  },
+
+  "trip_toll_charge": 1.00,
+
+  "rates": {
+    "westbound-weekday-0":    { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 },
+    "westbound-weekday-300":  { "label": "Early AM",    "z8": 72.83, "z9": 72.83, "z10": 56.49, "z11": 64.05, "z12": 64.05 },
+    "westbound-weekday-420":  { "label": "AM Peak",     "z8": 108.79,"z9": 108.79,"z10": 62.30, "z11": 99.24, "z12": 99.24 },
+    "westbound-weekday-570":  { "label": "Mid-Morning", "z8": 72.83, "z9": 72.83, "z10": 62.29, "z11": 66.50, "z12": 66.50 },
+    "westbound-weekday-630":  { "label": "Midday",      "z8": 72.82, "z9": 72.82, "z10": 56.48, "z11": 62.27, "z12": 64.04 },
+    "westbound-weekday-870":  { "label": "Afternoon",   "z8": 72.83, "z9": 72.83, "z10": 62.28, "z11": 62.28, "z12": 64.05 },
+    "westbound-weekday-930":  { "label": "PM Peak",     "z8": 108.79,"z9": 108.79,"z10": 62.29, "z11": 70.76, "z12": 70.76 },
+    "westbound-weekday-1080": { "label": "Evening",     "z8": 72.83, "z9": 72.83, "z10": 62.28, "z11": 62.28, "z12": 64.05 },
+    "westbound-weekday-1260": { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 },
+
+    "westbound-weekend-0":    { "label": "Early AM",    "z8": 50.57, "z9": 50.57, "z10": 50.57, "z11": 50.57, "z12": 50.57 },
+    "westbound-weekend-510":  { "label": "Morning",     "z8": 71.91, "z9": 55.99, "z10": 50.57, "z11": 50.57, "z12": 71.91 },
+    "westbound-weekend-600":  { "label": "Midday",      "z8": 78.86, "z9": 87.27, "z10": 50.58, "z11": 50.58, "z12": 83.99 },
+    "westbound-weekend-1140": { "label": "Evening",     "z8": 50.57, "z9": 50.57, "z10": 50.57, "z11": 50.57, "z12": 50.57 },
+    "westbound-weekend-1260": { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 },
+
+    "eastbound-weekday-0":    { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 },
+    "eastbound-weekday-300":  { "label": "Early AM",    "z8": 80.83, "z9": 82.79, "z10": 67.79, "z11": 73.08, "z12": 77.87 },
+    "eastbound-weekday-420":  { "label": "AM Peak",     "z8": 112.79,"z9": 112.79,"z10": 95.60, "z11": 95.60, "z12": 95.60 },
+    "eastbound-weekday-570":  { "label": "Mid-Morning", "z8": 80.83, "z9": 82.79, "z10": 67.79, "z11": 73.08, "z12": 78.02 },
+    "eastbound-weekday-630":  { "label": "Midday",      "z8": 80.82, "z9": 82.78, "z10": 67.78, "z11": 73.07, "z12": 77.86 },
+    "eastbound-weekday-870":  { "label": "Afternoon",   "z8": 80.83, "z9": 82.79, "z10": 69.40, "z11": 73.08, "z12": 97.06 },
+    "eastbound-weekday-930":  { "label": "PM Peak",     "z8": 119.21,"z9": 119.21,"z10": 102.73,"z11": 116.90,"z12": 116.87},
+    "eastbound-weekday-1080": { "label": "Evening",     "z8": 80.83, "z9": 82.79, "z10": 67.79, "z11": 73.08, "z12": 77.87 },
+    "eastbound-weekday-1260": { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 },
+
+    "eastbound-weekend-0":    { "label": "Morning",     "z8": 71.91, "z9": 71.91, "z10": 56.14, "z11": 50.57, "z12": 71.90 },
+    "eastbound-weekend-510":  { "label": "Morning",     "z8": 71.91, "z9": 71.91, "z10": 56.14, "z11": 50.57, "z12": 71.90 },
+    "eastbound-weekend-600":  { "label": "Midday",      "z8": 87.27, "z9": 87.27, "z10": 56.15, "z11": 52.84, "z12": 84.04 },
+    "eastbound-weekend-1140": { "label": "Evening",     "z8": 50.57, "z9": 50.57, "z10": 50.57, "z11": 50.57, "z12": 71.91 },
+    "eastbound-weekend-1260": { "label": "Off-Peak",    "z8": 50.56, "z9": 50.56, "z10": 50.56, "z11": 50.56, "z12": 50.56 }
+  }
+}
